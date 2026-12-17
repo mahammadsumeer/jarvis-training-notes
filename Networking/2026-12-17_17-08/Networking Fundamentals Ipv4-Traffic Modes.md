@@ -26,11 +26,6 @@ By the end of this guide, you will be able to:
 5. ✅ Distinguish **Unicast, Multicast, and Broadcast** traffic and identify use cases for each.
 6. ✅ Verify IP configuration from the **command line** and troubleshoot common DHCP/addressing failures.
 
- (Read First!)**
-> - The word rendered as *"Unicorn"* in the raw transcript is **Unicast** — a speech-to-text error.
-> - DHCP stands for **Dynamic Host *Configuration* Protocol** (the transcript's "Control" is a common classroom slip).
-> - *"Destination Translation"* in the transcript refers to **data transmission** from Device A to Device B.
-
 ---
 
 ## 2️⃣ Improvised Deep-Dive Concept Notes
