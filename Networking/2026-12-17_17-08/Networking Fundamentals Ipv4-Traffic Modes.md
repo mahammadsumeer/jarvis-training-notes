@@ -26,7 +26,7 @@ By the end of this guide, you will be able to:
 5. ✅ Distinguish **Unicast, Multicast, and Broadcast** traffic and identify use cases for each.
 6. ✅ Verify IP configuration from the **command line** and troubleshoot common DHCP/addressing failures.
 
-> ⚠️ **Trainer's Transcription Notes (Read First!)**
+ (Read First!)**
 > - The word rendered as *"Unicorn"* in the raw transcript is **Unicast** — a speech-to-text error.
 > - DHCP stands for **Dynamic Host *Configuration* Protocol** (the transcript's "Control" is a common classroom slip).
 > - *"Destination Translation"* in the transcript refers to **data transmission** from Device A to Device B.
@@ -97,8 +97,6 @@ When you want Internet at home:
 ### 2.3 Dynamic Addressing & DHCP
 
 **Definition — DHCP (Dynamic Host Configuration Protocol):** An application-layer protocol that **automatically assigns** IP addresses and other network settings (subnet mask, default gateway, DNS servers) to devices, eliminating manual configuration.
-
-> ✏️ **Correction from class:** DHCP = Dynamic Host **Configuration** Protocol (not "Control").
 
 **Why DHCP matters:**
 - 🖥️ Manually typing IPs into 500 office PCs is slow and error-prone.
